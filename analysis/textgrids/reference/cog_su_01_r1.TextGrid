@@ -1,0 +1,174 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0.0
+xmax = 3.4322083333333335
+tiers? <exists> 
+size = 3
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "words" 
+        xmin = 0.0 
+        xmax = 3.4322083333333335 
+        intervals: size = 11 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 1.21 
+            text = "" 
+        intervals [2]:
+            xmin = 1.21 
+            xmax = 1.34 
+            text = "我" 
+        intervals [3]:
+            xmin = 1.34 
+            xmax = 1.51 
+            text = "把" 
+        intervals [4]:
+            xmin = 1.51 
+            xmax = 1.77 
+            text = "酥" 
+        intervals [5]:
+            xmin = 1.77 
+            xmax = 1.94 
+            text = "餅" 
+        intervals [6]:
+            xmin = 1.94 
+            xmax = 2.06 
+            text = "念" 
+        intervals [7]:
+            xmin = 2.06 
+            xmax = 2.19 
+            text = "給" 
+        intervals [8]:
+            xmin = 2.19 
+            xmax = 2.32 
+            text = "你" 
+        intervals [9]:
+            xmin = 2.32 
+            xmax = 2.72 
+            text = "聽" 
+        intervals [10]:
+            xmin = 2.72 
+            xmax = 3.432208 
+            text = "" 
+        intervals [11]:
+            xmin = 3.432208 
+            xmax = 3.4322083333333335 
+            text = "" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "phones" 
+        xmin = 0.0 
+        xmax = 3.4322083333333335 
+        intervals: size = 23 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 1.21 
+            text = "" 
+        intervals [2]:
+            xmin = 1.21 
+            xmax = 1.31 
+            text = "w" 
+        intervals [3]:
+            xmin = 1.31 
+            xmax = 1.34 
+            text = "o˨˩˦" 
+        intervals [4]:
+            xmin = 1.34 
+            xmax = 1.39 
+            text = "p" 
+        intervals [5]:
+            xmin = 1.39 
+            xmax = 1.51 
+            text = "a˥˩" 
+        intervals [6]:
+            xmin = 1.51 
+            xmax = 1.69 
+            text = "s" 
+        intervals [7]:
+            xmin = 1.69 
+            xmax = 1.77 
+            text = "u˥" 
+        intervals [8]:
+            xmin = 1.77 
+            xmax = 1.82 
+            text = "pʲ" 
+        intervals [9]:
+            xmin = 1.82 
+            xmax = 1.89 
+            text = "i˨˩˦" 
+        intervals [10]:
+            xmin = 1.89 
+            xmax = 1.94 
+            text = "ŋ" 
+        intervals [11]:
+            xmin = 1.94 
+            xmax = 1.97 
+            text = "n" 
+        intervals [12]:
+            xmin = 1.97 
+            xmax = 2.0 
+            text = "j" 
+        intervals [13]:
+            xmin = 2.0 
+            xmax = 2.03 
+            text = "e˥˩" 
+        intervals [14]:
+            xmin = 2.03 
+            xmax = 2.06 
+            text = "n" 
+        intervals [15]:
+            xmin = 2.06 
+            xmax = 2.12 
+            text = "k" 
+        intervals [16]:
+            xmin = 2.12 
+            xmax = 2.19 
+            text = "ej˨˩˦" 
+        intervals [17]:
+            xmin = 2.19 
+            xmax = 2.24 
+            text = "ɲ" 
+        intervals [18]:
+            xmin = 2.24 
+            xmax = 2.32 
+            text = "i˨˩˦" 
+        intervals [19]:
+            xmin = 2.32 
+            xmax = 2.45 
+            text = "tʲ" 
+        intervals [20]:
+            xmin = 2.45 
+            xmax = 2.53 
+            text = "i˥˩" 
+        intervals [21]:
+            xmin = 2.53 
+            xmax = 2.72 
+            text = "ŋ" 
+        intervals [22]:
+            xmin = 2.72 
+            xmax = 3.432208 
+            text = "" 
+        intervals [23]:
+            xmin = 3.432208 
+            xmax = 3.4322083333333335 
+            text = "" 
+    item [3]:
+        class = "IntervalTier" 
+        name = "target" 
+        xmin = 0.0 
+        xmax = 3.4322083333333335 
+        intervals: size = 3 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 1.51 
+            text = "" 
+        intervals [2]:
+            xmin = 1.51 
+            xmax = 1.69 
+            text = "s_u" 
+        intervals [3]:
+            xmin = 1.69 
+            xmax = 3.4322083333333335 
+            text = "" 

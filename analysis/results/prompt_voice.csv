@@ -1,0 +1,6 @@
+source,n_frames,gap_pct,low_pct,median_f0_relaxed
+prompt 1,2226,23.5,8.2,89.6
+prompt 2,2424,33.0,15.5,91.4
+reference (26 sentences),6852,16.5,5.0,96.2
+clone (26 sentences),5973,16.7,7.7,89.7
+clone_prompt2 (26 sentences),6854,34.8,22.4,87.8

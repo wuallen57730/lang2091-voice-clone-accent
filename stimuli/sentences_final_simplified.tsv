@@ -1,0 +1,27 @@
+id	text	pinyin	unit	target	target_char	repetition	seed
+t3_05_r1	妈妈叫我去买鸡腿。	Māma jiào wǒ qù mǎi jītuǐ.	tone3	t3_final	腿	1	2092
+t3_02_r1	妈妈叫我去买糯米。	Māma jiào wǒ qù mǎi nuòmǐ.	tone3	t3_final	米	1	2092
+cog_shu_01_r1	我把书本念给你听。	Wǒ bǎ shūběn niàn gěi nǐ tīng.	cog	sh_u	書	1	2092
+t3_01_r1	妈妈叫我去买牛奶。	Māma jiào wǒ qù mǎi niúnǎi.	tone3	t3_final	奶	1	2092
+t3_04_r1	妈妈叫我去买铅笔。	Māma jiào wǒ qù mǎi qiānbǐ.	tone3	t3_final	筆	1	2092
+cog_shu_02_r1	我把输赢念给你听。	Wǒ bǎ shūyíng niàn gěi nǐ tīng.	cog	sh_u	輸	1	2092
+cog_sa_02_r1	我把三杯念给你听。	Wǒ bǎ sānbēi niàn gěi nǐ tīng.	cog	s_a	三	1	2092
+cog_su_02_r1	我把苏联念给你听。	Wǒ bǎ sūlián niàn gěi nǐ tīng.	cog	s_u	蘇	1	2092
+cog_sa_01_r1	我把撒野念给你听。	Wǒ bǎ sāyě niàn gěi nǐ tīng.	cog	s_a	撒	1	2092
+t3_03_r1	妈妈叫我去买饭碗。	Māma jiào wǒ qù mǎi fànwǎn.	tone3	t3_final	碗	1	2092
+cog_sha_02_r1	我把山坡念给你听。	Wǒ bǎ shānpō niàn gěi nǐ tīng.	cog	sh_a	山	1	2092
+cog_su_01_r1	我把酥饼念给你听。	Wǒ bǎ sūbǐng niàn gěi nǐ tīng.	cog	s_u	酥	1	2092
+cog_sha_01_r1	我把沙漠念给你听。	Wǒ bǎ shāmò niàn gěi nǐ tīng.	cog	sh_a	沙	1	2092
+t3_02_r2	妈妈叫我去买糯米。	Māma jiào wǒ qù mǎi nuòmǐ.	tone3	t3_final	米	2	2093
+cog_sha_01_r2	我把沙漠念给你听。	Wǒ bǎ shāmò niàn gěi nǐ tīng.	cog	sh_a	沙	2	2093
+cog_sa_02_r2	我把三杯念给你听。	Wǒ bǎ sānbēi niàn gěi nǐ tīng.	cog	s_a	三	2	2093
+t3_01_r2	妈妈叫我去买牛奶。	Māma jiào wǒ qù mǎi niúnǎi.	tone3	t3_final	奶	2	2093
+cog_su_01_r2	我把酥饼念给你听。	Wǒ bǎ sūbǐng niàn gěi nǐ tīng.	cog	s_u	酥	2	2093
+cog_shu_01_r2	我把书本念给你听。	Wǒ bǎ shūběn niàn gěi nǐ tīng.	cog	sh_u	書	2	2093
+t3_05_r2	妈妈叫我去买鸡腿。	Māma jiào wǒ qù mǎi jītuǐ.	tone3	t3_final	腿	2	2093
+t3_03_r2	妈妈叫我去买饭碗。	Māma jiào wǒ qù mǎi fànwǎn.	tone3	t3_final	碗	2	2093
+cog_shu_02_r2	我把输赢念给你听。	Wǒ bǎ shūyíng niàn gěi nǐ tīng.	cog	sh_u	輸	2	2093
+cog_sa_01_r2	我把撒野念给你听。	Wǒ bǎ sāyě niàn gěi nǐ tīng.	cog	s_a	撒	2	2093
+t3_04_r2	妈妈叫我去买铅笔。	Māma jiào wǒ qù mǎi qiānbǐ.	tone3	t3_final	筆	2	2093
+cog_sha_02_r2	我把山坡念给你听。	Wǒ bǎ shānpō niàn gěi nǐ tīng.	cog	sh_a	山	2	2093
+cog_su_02_r2	我把苏联念给你听。	Wǒ bǎ sūlián niàn gěi nǐ tīng.	cog	s_u	蘇	2	2093

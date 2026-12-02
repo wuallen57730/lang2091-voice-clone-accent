@@ -1,0 +1,6 @@
+# Only needed for `scripts/resample.py --backend scipy` (the default ffmpeg backend needs no Python packages).
+# Install in a virtual environment, not system-wide:
+#   python3 -m venv .venv && . .venv/bin/activate && pip install -r scripts/requirements.txt
+numpy>=1.24
+scipy>=1.10
+soundfile>=0.12

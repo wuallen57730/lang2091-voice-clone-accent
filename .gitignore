@@ -1,0 +1,25 @@
+# Voice recordings and voice clones: biometric data, not published.
+# (Manifests, TextGrids and result CSVs are included.)
+*.wav
+*.WAV
+*.m4a
+*.mp3
+*.flac
+
+# Course materials (instructor's copyright)
+refs/
+references/
+
+# Third-party code and model weights (see env/install.sh, env/dl_model.sh)
+tts/CosyVoice/
+tts/pretrained_models/
+env/whisper_cache/
+
+# Logs, caches, temp files
+*.log
+*.log.*
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

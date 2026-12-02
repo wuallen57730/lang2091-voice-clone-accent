@@ -1,0 +1,3 @@
+# openai-whisper==20231117 builds from sdist and its setup.py imports pkg_resources,
+# which recent setuptools no longer ships; keep build-isolation envs on an older setuptools.
+setuptools<70

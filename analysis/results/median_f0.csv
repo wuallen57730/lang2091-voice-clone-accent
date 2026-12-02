@@ -1,0 +1,4 @@
+condition,median_f0_hz
+reference,96.04
+clone,90.03
+clone_prompt2,88.85

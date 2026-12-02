@@ -1,0 +1,37 @@
+# CPU-only variant of tts/CosyVoice/requirements.txt (commit 074ca6dc).
+# Changes vs. upstream:
+#   - torch/torchaudio 2.3.1 from the PyTorch CPU index (upstream points at cu121)
+#   - onnxruntime-gpu==1.18.0 -> onnxruntime==1.18.0 (CPU)
+#   - removed: deepspeed, tensorrt-cu12, tensorrt-cu12-bindings, tensorrt-cu12-libs (GPU-only)
+#   - removed (web UI / server / training only, not imported for inference; saves bandwidth):
+#       gradio, fastapi, fastapi-cli, uvicorn, tensorboard, grpcio, grpcio-tools
+#   - pyarrow kept: cosyvoice2.yaml references cosyvoice.dataset.processor, which imports it
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.3.1+cpu
+torchaudio==2.3.1+cpu
+conformer==0.3.2
+diffusers==0.29.0
+gdown==5.1.0
+hydra-core==1.3.2
+HyperPyYAML==1.2.3
+inflect==7.3.1
+librosa==0.10.2
+lightning==2.2.4
+matplotlib==3.7.5
+modelscope==1.20.0
+networkx==3.1
+numpy==1.26.4
+omegaconf==2.3.0
+onnx==1.16.0
+onnxruntime==1.18.0
+openai-whisper==20231117
+protobuf==4.25
+pydantic==2.7.0
+pyworld==0.3.4
+rich==13.7.1
+soundfile==0.12.1
+transformers==4.51.3
+x-transformers==2.11.24
+wetext==0.0.4
+wget==3.2
+pyarrow==18.1.0
